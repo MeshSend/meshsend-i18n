@@ -1,0 +1,50 @@
+[
+  {
+    "theme": "account",
+    "iosSymbol": "person.crop.circle.badge.xmark",
+    "androidIcon": "AccountOff",
+    "note": "No account / local device identity"
+  },
+  {
+    "theme": "no_servers",
+    "iosSymbol": "wifi.slash",
+    "androidIcon": "WifiOff",
+    "note": "No official or third-party servers"
+  },
+  {
+    "theme": "trusted_peer",
+    "iosSymbol": "network",
+    "androidIcon": "Network",
+    "note": "LAN devices and self-configured relays"
+  },
+  {
+    "theme": "open_relay",
+    "iosSymbol": "chevron.left.forwardslash.chevron.right",
+    "androidIcon": "Code",
+    "note": "Open-source relay server"
+  },
+  {
+    "theme": "e2ee",
+    "iosSymbol": "lock.shield",
+    "androidIcon": "ShieldLock",
+    "note": "End-to-end encrypted transfers"
+  },
+  {
+    "theme": "relay_metadata",
+    "iosSymbol": "server.rack",
+    "androidIcon": "Relays",
+    "note": "Relay metadata"
+  },
+  {
+    "theme": "no_tracking",
+    "iosSymbol": "eye.slash",
+    "androidIcon": "EyeOff",
+    "note": "No tracking"
+  },
+  {
+    "theme": "local_storage",
+    "iosSymbol": "internaldrive",
+    "androidIcon": "Drive",
+    "note": "Local storage"
+  }
+]

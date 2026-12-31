@@ -1,0 +1,79 @@
+[
+  {
+    "category": "private_key",
+    "iosSymbol": "key.horizontal.fill",
+    "androidIcon": "Key",
+    "dotnetIcon": "IconKey",
+    "note": "PEM private key or SSH key"
+  },
+  {
+    "category": "token",
+    "iosSymbol": "key.viewfinder",
+    "androidIcon": "Token",
+    "dotnetIcon": "IconToken",
+    "note": "API key, bearer token, or JWT"
+  },
+  {
+    "category": "password",
+    "iosSymbol": "lock.fill",
+    "androidIcon": "Lock",
+    "dotnetIcon": "IconLock",
+    "note": "Password or passcode"
+  },
+  {
+    "category": "otp",
+    "iosSymbol": "number.square.fill",
+    "androidIcon": "PinCode",
+    "dotnetIcon": "IconOtp",
+    "note": "OTP / 2FA / verification code"
+  },
+  {
+    "category": "bank_card",
+    "iosSymbol": "creditcard.fill",
+    "androidIcon": "CreditCard",
+    "dotnetIcon": "IconCreditCard",
+    "note": "Bank card number"
+  },
+  {
+    "category": "id_card",
+    "iosSymbol": "person.text.rectangle.fill",
+    "androidIcon": "IdCard",
+    "dotnetIcon": "IconIdCard",
+    "note": "Resident ID card number"
+  },
+  {
+    "category": "wifi",
+    "iosSymbol": "wifi",
+    "androidIcon": "Wifi",
+    "dotnetIcon": "IconWifi",
+    "note": "Wi-Fi configuration payload"
+  },
+  {
+    "category": "url",
+    "iosSymbol": "link",
+    "androidIcon": "Link",
+    "dotnetIcon": "IconLink",
+    "note": "HTTP / HTTPS link"
+  },
+  {
+    "category": "email",
+    "iosSymbol": "envelope.fill",
+    "androidIcon": "Mail",
+    "dotnetIcon": "IconMail",
+    "note": "Email address"
+  },
+  {
+    "category": "phone",
+    "iosSymbol": "phone.fill",
+    "androidIcon": "Call",
+    "dotnetIcon": "IconPhone",
+    "note": "Phone number"
+  },
+  {
+    "category": "ip",
+    "iosSymbol": "network",
+    "androidIcon": "Network",
+    "dotnetIcon": "IconNetwork",
+    "note": "IPv4 address"
+  }
+]
